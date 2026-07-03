@@ -1,0 +1,34 @@
+## .gitignore para projetos .NET/C#
+
+# Pastas de build
+[Bb]in/
+[Oo]bj/
+
+# Arquivos do Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Pastas do Visual Studio Code (se usar também)
+.vscode/
+
+# Resultados de build/publish
+[Dd]ebug/
+[Rr]elease/
+publish/
+
+# Arquivos de log
+*.log
+
+# NuGet
+*.nupkg
+**/packages/*
+!**/packages/build/
+
+# Arquivos de teste
+[Tt]est[Rr]esult*/
+
+# Rider (se usar)
+.idea/
